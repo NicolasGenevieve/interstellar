@@ -94,6 +94,7 @@ export default function App() {
           horizontal={true}
           style={styles.actorsContainer}
           showsHorizontalScrollIndicator={false}
+          contentContainerStyle={{ gap: 20 }}
         >
           <View style={styles.actorsCards}>
             <View style={styles.actorsCardsImgContainer}>
@@ -272,7 +273,6 @@ const styles = StyleSheet.create({
     // borderStyle: "solid",
     height: "100%",
     width: 150,
-    marginRight: 20,
   },
   actorsCardsImgContainer: {
     //  borderWidth: 3,
